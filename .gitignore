@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+source/.cph/
+source/tempCodeRunnerFile.py
+*.zip
+1_data_pipeline/data/live/
+1_data_pipeline/data/processed/features_rebuilt.csv
+2_eda/demo_outputs/
+3_machine_learning/models/retrained/
+3_machine_learning/reports/retrained/
