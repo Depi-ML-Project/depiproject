@@ -1,0 +1,8 @@
+feature,impurity_importance,permutation_auc_drop
+return,0.22593,0.00186
+close_vs_ma20,0.14522,-0.00177
+close_vs_ma50,0.12908,-5e-05
+volume_change,0.12876,-0.00201
+volatility_20,0.12458,-0.00176
+rsi_14,0.12384,0.00082
+ma20_vs_ma50,0.1226,-0.00124

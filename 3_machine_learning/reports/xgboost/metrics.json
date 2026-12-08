@@ -1,0 +1,62 @@
+{
+  "test_accuracy": 0.5128571428571429,
+  "test_balanced_acc": 0.5020378249785138,
+  "test_roc_auc": 0.5103329056430942,
+  "test_f1": 0.6559251725739546,
+  "recall_down": 0.0997343524257818,
+  "recall_up": 0.9043412975312458,
+  "model": "XGBoost",
+  "rows": 44100,
+  "test_start": "2025-02-21",
+  "test_end": "2026-11-20",
+  "cv_roc_auc": 0.5037673621284938,
+  "best_params": {
+    "classifier__colsample_bytree": 0.848553073033381,
+    "classifier__learning_rate": 0.016533819011891496,
+    "classifier__max_depth": 3,
+    "classifier__min_child_weight": 4,
+    "classifier__n_estimators": 149,
+    "classifier__reg_lambda": 6.962700559185838,
+    "classifier__subsample": 0.7935133228268232
+  },
+  "confusion_matrix": [
+    [
+      2140,
+      19317
+    ],
+    [
+      2166,
+      20477
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.4969809568044589,
+      "recall": 0.0997343524257818,
+      "f1-score": 0.166129720917595,
+      "support": 21457.0
+    },
+    "1": {
+      "precision": 0.5145750615670704,
+      "recall": 0.9043412975312458,
+      "f1-score": 0.6559251725739546,
+      "support": 22643.0
+    },
+    "accuracy": 0.5128571428571429,
+    "macro avg": {
+      "precision": 0.5057780091857647,
+      "recall": 0.5020378249785138,
+      "f1-score": 0.4110274467457748,
+      "support": 44100.0
+    },
+    "weighted avg": {
+      "precision": 0.5060145920457245,
+      "recall": 0.5128571428571429,
+      "f1-score": 0.4176135851319929,
+      "support": 44100.0
+    }
+  },
+  "input_count": 17,
+  "includes_benchmark": true,
+  "note": "Supplied features; original 70/15/15 date split. Final labels and split-crossing labels removed. Date-based CV replaces the original symbol-ordered row CV. Test period was already inspected in the supplied notebook."
+}

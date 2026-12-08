@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc
+always_majority_class,0.5194,0.5194,1.0,0.6837,0.5
+same_as_yesterday,0.5008,0.5195,0.5192,0.5193,0.4984
+random_forest_train,0.5365,0.5324,0.9269,0.6763,0.5478
+random_forest_test,0.5167,0.5201,0.8999,0.6592,0.5036

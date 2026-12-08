@@ -1,0 +1,12 @@
+sector,rows,accuracy,always_up_accuracy,roc_auc
+Communication Services,8802,0.5128,0.5181,0.4954
+Consumer Discretionary,8802,0.5005,0.5026,0.4984
+Consumer Staples,8802,0.5231,0.5226,0.5009
+Energy,8802,0.5167,0.5293,0.5044
+Financials,8802,0.5343,0.5351,0.503
+Health Care,8802,0.5156,0.5182,0.4994
+Industrials,8802,0.5178,0.5178,0.5089
+Information Technology,8802,0.5135,0.5187,0.5065
+Materials,8802,0.504,0.5082,0.5152
+Real Estate,8802,0.5168,0.5156,0.5051
+Utilities,8802,0.5286,0.5273,0.494

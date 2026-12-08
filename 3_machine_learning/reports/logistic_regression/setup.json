@@ -1,0 +1,19 @@
+{
+  "features": [
+    "return",
+    "volatility_20",
+    "rsi_14",
+    "volume_change",
+    "close_vs_ma20",
+    "close_vs_ma50",
+    "ma20_vs_ma50"
+  ],
+  "split_date": "2023-01-01",
+  "train_rows": 189784,
+  "test_rows": 96822,
+  "best_params": {
+    "model__C": 0.01,
+    "model__class_weight": null
+  },
+  "cv_auc": 0.5064818045448131
+}
