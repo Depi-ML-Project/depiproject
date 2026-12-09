@@ -1,0 +1,100 @@
+symbol,company,sector,first_date,last_date,sessions
+ADM,Archer Daniels Midland,Consumer Staples,2015-03-16,2026-11-24,2943
+AKAM,Akamai Technologies,Information Technology,2015-03-16,2026-11-24,2943
+ALB,Albemarle Corporation,Materials,2015-03-16,2026-11-24,2943
+AMD,Advanced Micro Devices,Information Technology,2015-03-16,2026-11-24,2943
+APP,AppLovin,Communication Services,2021-06-24,2026-11-24,1362
+ATO,Atmos Energy,Utilities,2015-03-16,2026-11-24,2943
+AVY,Avery Dennison,Materials,2015-03-16,2026-11-24,2943
+BALL,Ball Corporation,Materials,2015-03-16,2026-11-24,2943
+BBY,Best Buy,Consumer Discretionary,2015-03-16,2026-11-24,2943
+BF-B,Brown–Forman,Consumer Staples,2015-03-16,2026-11-24,2943
+BKNG,Booking Holdings,Consumer Discretionary,2015-03-16,2026-11-24,2943
+BNY,BNY Mellon,Financials,2015-03-16,2026-11-24,2943
+BRO,Brown & Brown,Financials,2015-03-16,2026-11-24,2943
+BSX,Boston Scientific,Health Care,2015-03-16,2026-11-24,2943
+C,Citigroup,Financials,2015-03-16,2026-11-24,2943
+CAH,Cardinal Health,Health Care,2015-03-16,2026-11-24,2943
+CARR,Carrier Global,Industrials,2020-05-29,2026-11-24,1632
+CASY,Casey's,Consumer Staples,2015-03-16,2026-11-24,2943
+CF,CF Industries,Materials,2015-03-16,2026-11-24,2943
+CHD,Church & Dwight,Consumer Staples,2015-03-16,2026-11-24,2942
+CHRW,C.H. Robinson,Industrials,2015-03-16,2026-11-24,2943
+CHTR,Charter Communications,Communication Services,2015-03-16,2026-11-24,2943
+CMS,CMS Energy,Utilities,2015-03-16,2026-11-24,2943
+CNC,Centene Corporation,Health Care,2015-03-16,2026-11-24,2942
+COF,Capital One,Financials,2015-03-16,2026-11-24,2943
+COP,ConocoPhillips,Energy,2015-03-16,2026-11-24,2943
+COR,Cencora,Health Care,2015-03-16,2026-11-24,2943
+COST,Costco,Consumer Staples,2015-03-16,2026-11-24,2943
+CPT,Camden Property Trust,Real Estate,2015-03-16,2026-11-24,2943
+CVX,Chevron Corporation,Energy,2015-03-16,2026-11-24,2943
+D,Dominion Energy,Utilities,2015-03-16,2026-11-24,2943
+DECK,Deckers Brands,Consumer Discretionary,2015-03-16,2026-11-24,2943
+DELL,Dell Technologies,Information Technology,2016-10-26,2026-11-24,2534
+DRI,Darden Restaurants,Consumer Discretionary,2015-03-16,2026-11-24,2943
+ECHO,EchoStar,Communication Services,2015-03-16,2026-11-24,2943
+ECL,Ecolab,Materials,2015-03-16,2026-11-24,2943
+ED,Consolidated Edison,Utilities,2015-03-16,2026-11-24,2943
+EQIX,Equinix,Real Estate,2015-03-16,2026-11-24,2943
+ETR,Entergy,Utilities,2015-03-16,2026-11-24,2943
+EXC,Exelon,Utilities,2015-03-16,2026-11-24,2943
+EXPD,Expeditors International,Industrials,2015-03-16,2026-11-24,2943
+EXR,Extra Space Storage,Real Estate,2015-03-16,2026-11-24,2943
+F,Ford Motor Company,Consumer Discretionary,2015-03-16,2026-11-24,2943
+FANG,Diamondback Energy,Energy,2015-03-16,2026-11-24,2943
+FAST,Fastenal,Industrials,2015-03-16,2026-11-24,2943
+GOOGL,Alphabet Inc.(Class A),Communication Services,2015-03-16,2026-11-24,2943
+HAL,Halliburton,Energy,2015-03-16,2026-11-24,2943
+HD,Home Depot (The),Consumer Discretionary,2015-03-16,2026-11-24,2943
+HST,Host Hotels & Resorts,Real Estate,2015-03-16,2026-11-24,2943
+IFF,International Flavors & Fragrances,Materials,2015-03-16,2026-11-24,2943
+INCY,Incyte,Health Care,2015-03-16,2026-11-24,2943
+INTC,Intel,Information Technology,2015-03-16,2026-11-24,2943
+IP,International Paper,Materials,2015-03-16,2026-11-24,2943
+JBHT,J.B. Hunt,Industrials,2015-03-16,2026-11-24,2943
+JNJ,Johnson & Johnson,Health Care,2015-03-16,2026-11-24,2943
+KIM,Kimco Realty,Real Estate,2015-03-16,2026-11-24,2943
+LYV,Live Nation Entertainment,Communication Services,2015-03-16,2026-11-24,2943
+MGM,MGM Resorts,Consumer Discretionary,2015-03-16,2026-11-24,2943
+MNST,Monster Beverage,Consumer Staples,2015-03-16,2026-11-24,2943
+MPC,Marathon Petroleum,Energy,2015-03-16,2026-11-24,2943
+MRK,Merck & Co.,Health Care,2015-03-16,2026-11-24,2943
+MRSH,Marsh McLennan,Financials,2015-03-16,2026-11-24,2943
+MSFT,Microsoft,Information Technology,2015-03-16,2026-11-24,2943
+NDAQ,"Nasdaq, Inc.",Financials,2015-03-16,2026-11-24,2943
+NKE,"Nike, Inc.",Consumer Discretionary,2015-03-16,2026-11-24,2943
+NSC,Norfolk Southern,Industrials,2015-03-16,2026-11-24,2943
+NWSA,News Corp(Class A),Communication Services,2015-03-16,2026-11-24,2943
+OKE,Oneok,Energy,2015-03-16,2026-11-24,2943
+ON,ON Semiconductor,Information Technology,2015-03-16,2026-11-24,2943
+OXY,Occidental Petroleum,Energy,2015-03-16,2026-11-24,2943
+PCG,PG&E Corporation,Utilities,2015-03-16,2026-11-24,2943
+PFE,Pfizer,Health Care,2015-03-16,2026-11-24,2943
+PKG,Packaging Corporation of America,Materials,2015-03-16,2026-11-24,2943
+PLD,Prologis,Real Estate,2015-03-16,2026-11-24,2943
+PLTR,Palantir Technologies,Information Technology,2020-12-09,2026-11-24,1497
+PM,Philip Morris International,Consumer Staples,2015-03-16,2026-11-24,2943
+PPL,PPL Corporation,Utilities,2015-03-16,2026-11-24,2943
+PSA,Public Storage,Real Estate,2015-03-16,2026-11-24,2943
+ROK,Rockwell Automation,Industrials,2015-03-16,2026-11-24,2943
+ROL,"Rollins, Inc.",Industrials,2015-03-16,2026-11-24,2943
+SBAC,SBA Communications,Real Estate,2015-03-16,2026-11-24,2942
+SHW,Sherwin-Williams,Materials,2015-03-16,2026-11-24,2943
+SKYD,Skydance,Communication Services,2015-03-16,2026-11-24,2943
+SRE,Sempra,Utilities,2015-03-16,2026-11-24,2943
+SYK,Stryker Corporation,Health Care,2015-03-16,2026-11-24,2943
+TEL,TE Connectivity,Information Technology,2015-03-16,2026-11-24,2943
+TER,Teradyne,Information Technology,2015-03-16,2026-11-24,2943
+TKO,TKO Group Holdings,Communication Services,2015-03-16,2026-11-24,2943
+TPL,Texas Pacific Land Corporation,Energy,2015-03-16,2026-11-24,2943
+TRV,Travelers Companies (The),Financials,2015-03-16,2026-11-24,2943
+TSLA,"Tesla, Inc.",Consumer Discretionary,2015-03-16,2026-11-24,2943
+TSN,Tyson Foods,Consumer Staples,2015-03-16,2026-11-24,2943
+TTWO,Take-Two Interactive,Communication Services,2015-03-16,2026-11-24,2943
+UAL,United Airlines Holdings,Industrials,2015-03-16,2026-11-24,2943
+VLO,Valero Energy,Energy,2015-03-16,2026-11-24,2943
+WELL,Welltower,Real Estate,2015-03-16,2026-11-24,2943
+WFC,Wells Fargo,Financials,2015-03-16,2026-11-24,2943
+WMT,Walmart,Consumer Staples,2015-03-16,2026-11-24,2943
+WTW,Willis Towers Watson,Financials,2015-03-16,2026-11-24,2942

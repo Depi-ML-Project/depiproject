@@ -1,0 +1,10 @@
+,count
+duplicate_symbol_date,0
+invalid_date,0
+infinite_numeric_values,0
+non_positive_price_rows,0
+negative_volume,0
+zero_volume,5
+high_below_low,0
+open_outside_range,6
+close_outside_range,0
